@@ -6,3 +6,6 @@ Página estática (GitHub Pages) para que los estudiantes consulten sus notas co
 - `data/cursos.json` lista los cursos disponibles; cada curso tiene su archivo en `data/`.
 - Los archivos de datos y las claves se generan fuera del repositorio con el script del profesor. Las claves nunca se suben.
 - La nota oficial es la registrada en AYRE.
+
+## Despliegue en Vercel
+Importar el repositorio con Framework Preset **Other**, sin comando de build y con la raíz como directorio de salida. Cada push a `main` publica la versión nueva.
