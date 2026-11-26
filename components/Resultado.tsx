@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { fechaCorta, num, pts } from "@/lib/formato";
 import type { Curso, NotasEstudiante } from "@/lib/tipos";
+import Asistencia from "./Asistencia";
 
 const Pendiente = () => <span className="pendiente">Pendiente</span>;
 
@@ -91,6 +92,10 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
         </table>
         <p className="nota">{curso.aviso} Promedio del grupo calculado con {st.n} estudiantes.</p>
       </div>
+
+      {curso.sesiones && curso.sesiones.length > 0 && notas.asistencia && (
+        <Asistencia curso={curso} estados={notas.asistencia} />
+      )}
 
       <button className="secundario" onClick={onSalir}>Salir</button>
     </>

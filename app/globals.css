@@ -60,3 +60,16 @@ tr.grupo td { background: var(--pri-2); font-weight: 650; font-size: 14px; }
 .leyenda { font-size: 13px; color: var(--tenue); display: flex; gap: 16px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
 .leyenda i { display: inline-block; width: 2px; height: 12px; background: var(--prom); vertical-align: middle; margin-right: 6px; }
 .pie { padding: 0 16px 30px; font-size: 13px; color: var(--tenue); }
+
+/* Asistencia */
+:root { --ret: #8a5a00; --ret-bg: #fdf3dc; --jus: #3b5b8a; --jus-bg: #e8eef8; }
+@media (prefers-color-scheme: dark) { :root { --ret: #f0c060; --ret-bg: #3a2e14; --jus: #9fb8e0; --jus-bg: #1d2b3b; } }
+.titulo-seccion { margin: 0; font-size: 18px; font-weight: 650; }
+.final .n.pequeno { font-size: 32px; }
+.resumen-asistencia { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 6px; }
+.estado { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.estado.presente { background: var(--ok-bg); color: var(--ok); }
+.estado.retardo { background: var(--ret-bg); color: var(--ret); }
+.estado.ausente { background: var(--mal-bg); color: var(--mal); }
+.estado.justificada { background: var(--jus-bg); color: var(--jus); }
+.fecha-col { white-space: nowrap; color: var(--tenue); }
