@@ -73,3 +73,12 @@ tr.grupo td { background: var(--pri-2); font-weight: 650; font-size: 14px; }
 .estado.ausente { background: var(--mal-bg); color: var(--mal); }
 .estado.justificada { background: var(--jus-bg); color: var(--jus); }
 .fecha-col { white-space: nowrap; color: var(--tenue); }
+
+/* Listado por código */
+.buscador { margin: 16px 0 8px; max-width: 320px; }
+.selector { width: auto; }
+.listado tbody tr { cursor: pointer; }
+.listado tbody tr:hover td { background: var(--pri-2); }
+.codigo { color: var(--pri); font-weight: 600; text-decoration: none; font-variant-numeric: tabular-nums; }
+.codigo:hover { text-decoration: underline; }
+.listado .pildora { margin-top: 0; }

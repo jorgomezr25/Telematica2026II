@@ -8,7 +8,7 @@
  "escala": 100,
  "nota_minima": 3.0,
  "aviso": "Consulta informativa. La nota oficial es la registrada en AYRE.",
- "actualizado": "2026-11-26 17:42",
+ "actualizado": "2026-11-26 17:50",
  "componentes": [
   {
    "corte": 1,
@@ -156,95 +156,585 @@
   "definitiva": 3.2,
   "asistencia": 96.57
  },
- "kdf": {
-  "alg": "PBKDF2-SHA256",
-  "iteraciones": 250000
- },
- "registros": {
-  "86222b1cde23cb99459034d879941dd2": {
-   "s": "iP/jK2JMULs3IbTx2Qt1nw==",
-   "iv": "rp3jZ44n9085AS7r",
-   "ct": "j6KhgBXPMMbXHrgbXO9eVmn9Q6rRt7LSVE7XIzqFirobeOeLowX6chwPsHMxvv83V2VaNMTaP1PViUVsrar7bEt5CgFCMyMuAkDayBL9DhgM8VuuT84BiqKbtpuPgG1PV9YpMUUmvtI1zy1eYiywVjH3WLL/e62WamQQWqbW2QPX80n2nzPIlXOZLqPqax+YNg0vM8piNygdqNispO6lWDZOW0ICkdQchOSsCpFHfHoNyy2NE5NFoD551qMxy20AIqgdoKyWNgYnFyYBnjDtw38UHkARAPuBoC1RXHl8aY89182irDWzoU9B5JkNhCK/eOxeSyUrtKPQWayFlk+iELH5TEvw3/rDLFbOUROP3/XMccfZWFBQImQDDmUeakY="
+ "modo": "publico",
+ "estudiantes": [
+  {
+   "codigo": "2019119079",
+   "componentes": [
+    20.0,
+    28.0,
+    45.0,
+    24.0,
+    45.0,
+    0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    93.0,
+    69.0,
+    45.0
+   ],
+   "puntos": 207.0,
+   "definitiva": 2.07,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "30bc4288c0bad109b619bb1ec06cf152": {
-   "s": "0r7bSuE1ixNZGER3ho14ug==",
-   "iv": "uhRlRJMK6r1VNANW",
-   "ct": "es32NJYcQMbl4CISrobtNSNxBBKxhxggp3lvcLeEsF9ly2bkVkCiIwwkhzxuwtBaN11aJ2JvMQK02FgUuLeEETohThvMBz+YPDhRh0XvhCKBK4j2POE6HiTWKgDdO7512Pl7rVG6/u4E6ps93+jlR2ty9pW2YS+nPriaVjTvoLsrXNC9vw9OHc8GjiwmkhYDdBzxu/siruI17g4WzvPC3OQaYKrXMy1O7nW/fuKI8L8a1Alw1Z2Wtm2jgDa3Eb6zQHRM+PZdR5pjA5jWgoPO8wxfwJgNl9PAkqJa9qUJUYbAr5EdFjq220M++rGJZjaLNyK9fyrIN0woji/09wG0Mg9a/qf5diaOTpL37uJl5Ze8alXLUvwHIy9dAnRuAXcckQ=="
+  {
+   "codigo": "2020119047",
+   "componentes": [
+    20.0,
+    28.0,
+    45.0,
+    29.0,
+    150.0,
+    42.0,
+    0,
+    25.0
+   ],
+   "cortes": [
+    93.0,
+    179.0,
+    67.0
+   ],
+   "puntos": 339.0,
+   "definitiva": 3.39,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "0d6f64bb0e4c6ceaf71986b968faf8a6": {
-   "s": "ujNwa9h37oTsujBm8J/h6w==",
-   "iv": "U0XzpgFaQHKZ2pdM",
-   "ct": "nj+73+c8rBRCKCb2m08aKplsXAssegZjoKiZNi9/fzSBMc7GOXXYx1cgkL9Px0Nq3bSwVwNtk7r/ppMuONWFP7cDZ6XrPL6+EnfHaCzBex+N8iLPuX0NfAIDw4kqxrBCuFrFaUlsuBq1GRbFabv2S4oWOCEeqjuj94XKiAxuHJifHg9kitg8nzRTOGhEknF86nV2STRFN+YLyq3pWgRgSwFLdUwIYUfphym2FTTcBjClC0ovWK/wo6umc7i0vSJ1QcFAhUsg0Dcj0ManhASQ6izIzttcW6raf7ide0SrGqsTx6/xCIrPuqapFJoSBzTz3mVGbj1dUHtaKl6h365iLUb0Vrrn0/DYFW9CeIZgNCHu+eB2cqC6cn4TixQD8NDV"
+  {
+   "codigo": "2021119048",
+   "componentes": [
+    20.0,
+    28.0,
+    45.0,
+    50.0,
+    67.5,
+    48.0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    93.0,
+    117.5,
+    93.0
+   ],
+   "puntos": 303.5,
+   "definitiva": 3.04,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "5238fc9cbeea92394fb48fc9c5531c50": {
-   "s": "J7+CmhP9UXGeXg6ikt1MEA==",
-   "iv": "iwC9/JskBK2O3fVS",
-   "ct": "FcqDgAsM22uf4AMudWsO2TupF41YQfc5cZgvDF6ZoMkqD6np8yYfT4heitJQdRzFOLzI9V179vHnKM2xHTZwMTWpQYiy/NVhS7CDdHmC5uXgXr35WpbN/yW++5mTBVb+G/pjqNYD93qxBJlkjDfWNXtvv1Os0b20lZAlgKJd1JWCI4onu7636YzFAVJrzyDGradJ4CKZv65QAwpJvd7ywX/8WU7KjzsA3AYYQ7cDy+evAHMFWmp8/4Y2CstVgsM8kqqPxT/CTaT9TzRfBy3RexSkzMeuUrcM/Pk+GjSfE/jGX9BV5S3NHDuyO2L1B1HWSCPiRcgfGN4dwe0lGanB5+tJwrgetKfmOdslvfuMZ52FL9QiQkjY68kPIfKsHak15HE="
+  {
+   "codigo": "2021119059",
+   "componentes": [
+    20.0,
+    28.0,
+    37.5,
+    29.0,
+    1.5,
+    42.0,
+    0,
+    0
+   ],
+   "cortes": [
+    85.5,
+    30.5,
+    42.0
+   ],
+   "puntos": 158.0,
+   "definitiva": 1.58,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "F",
+    "P",
+    "F"
+   ]
   },
-  "6a51d1928b00f51f555fd0f206293ea7": {
-   "s": "tjnPOu0XNx5yUDZb4/oWAg==",
-   "iv": "hPWiWDncaIj/T4nq",
-   "ct": "29GgfP8d/5F2RcdfKGY6yyyqYfU7vynk+hWwnEmWmSsB6Kgg2cYAxh0EY8Z6BdfVeZQUEIRlPFIbGAuVNYbvC/wEEZm78hsJ0D7xc0k3GUroBD67yMS5WShI1N2Jw84LMYHqSOhIhwj2UsedYARkfFqv8AgqVBdhk6eCxZAmSRdvgCfKVm5cnUq4DrtYTpe0CTj/xFYLc/cu+q1jkg7osO3KzdtVMSUO/X7ydsygyEIF/R2fLkTrjw9dpHsNWP2LblYeCjNxZVRAw34DZS65xgF2BHTawu02+0aHrBK0Tw5PQ0r6IMPM5cv/yupE/n+dUJY3Dvs2OoWt3wlLCihYR0iWUT04oO3e3jriITSqWImmZuKcdoKTMmudLk90TFOjNJn8C7Dvng=="
+  {
+   "codigo": "2021219050",
+   "componentes": [
+    0,
+    28.0,
+    90.0,
+    45.0,
+    52.5,
+    47.0,
+    19.0,
+    20.0
+   ],
+   "cortes": [
+    118.0,
+    97.5,
+    86.0
+   ],
+   "puntos": 301.5,
+   "definitiva": 3.02,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "cae84e2fbc33ad0d54defaf8ff91b6db": {
-   "s": "KDe4tGt6k/E7RhFr32IiGw==",
-   "iv": "6q0rxwJplYCPcuKd",
-   "ct": "zUhSUBNkEajf7PqKdy+M50rzZnK8RDrID67Rz+Bc6LOWRZT6x37sVuRqMCY1yk81exDx5RWUbYRZOyvgdzibtFs/3XyG6epv9ppQStUAWHYvIkcsx/kRcPOiqCMElbrj6ZrQ9AayPoIrb+uCcyqlQmW8YMAO4lodRzSzfHXQP0xf5KOW7vgyD4OgIWYhBt98S3lhIBGsV5gujzK0k58ce8VFCsulO50+znFO1jg8wneBOrSPxC4YU3UMqFAqd+MvFTJjTpESdzweYRf1n/MGceLGBNxtCUjJJalLCSEH6hEEnrxXErIvJddgpG5BwA/5IUOWRC5uC0iNQJzYsicRWMep6cyFxozgZzbhkb8qe1gNB1notM9/hQ=="
+  {
+   "codigo": "2021219106",
+   "componentes": [
+    0,
+    30.0,
+    52.5,
+    47.0,
+    82.5,
+    50.0,
+    17.0,
+    20.0
+   ],
+   "cortes": [
+    82.5,
+    129.5,
+    87.0
+   ],
+   "puntos": 299.0,
+   "definitiva": 2.99,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "36a757c8d68377bb407f803c42dfa54c": {
-   "s": "7yZQNaruhFOCR4GUbXVfjA==",
-   "iv": "ETrj+5gn/eSmubed",
-   "ct": "sHw5nrnj6xzFFF7RL7fPZayV1cdUu7vCL9zJimgwGwSQKZZIxDp4qRVIIeGYfPNSstWRgthFLGmZ0h3CVI+vM9ogCgoKwROsV1JGIeZPCbm64SCEkAHS75f2jCUz7yT81ds4FIipZR6h7iCSAUC1v70RnoO+gtUYanhTzNkO1cfmdSe0iQwMlFT3L1P8+ujsWgJJd1ugKfHJo5pGogkluHxWG7b/o1ODqEj8YkQj8shiSSdXYRjwkwDF3Cj0yIjGckz/LkvxBa5talklnA3GCYpuaRFbXJ9D5bz81NcvVvJGyFWTasVehwdN/mkyzUbdPC3NggryNOFcQHnJxnjbvNK3wt5/2S0l3zWDZTLxugbpC14DDj+qLSFVIFQm/FKXPHQylX3LTyaUe7E="
+  {
+   "codigo": "2022119033",
+   "componentes": [
+    20.0,
+    29.0,
+    75.0,
+    47.0,
+    150.0,
+    50.0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    124.0,
+    197.0,
+    95.0
+   ],
+   "puntos": 416.0,
+   "definitiva": 4.16,
+   "asistencia": [
+    "F",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "4cf394a0d1c1dbb5a8fb87f462073b4a": {
-   "s": "IQ4xr1JKa3t+9rJmBF9x+A==",
-   "iv": "k+6wX+iYxagC/1aw",
-   "ct": "1IixBhWUeMtPvvoxxOyJ7QdNoMY2qZdcyo9XfbwX3upcPcIisFcEPGPp/L4UaHOjIHr5W+Zo/VxEMxe1ghxtMQVIMUTRoVl4QB+aoOIGt+858VH7ySmcnwyj9KRvI8Hju1Q7lwNfcvLZomRHdqQpTuCm0/r2CTvfAp4r3oqEz0taOMm7DJKapCfzseI2zX15s1LvZP6gTqUFk4auPijKq3NzJaD9uU/H9StauduHrGDKfzaJ9HGNYCPt4uq59WyDmKkXvqO6Ajt2s5HC78VJKWCwBn3BLOajFpUzgVZvKeu3+ak2NbJfrKQgBBzG3lDJae3hnAAq1GGtIJnEwLapwI6pbhR4NnMKHvRr8sJBX4kvpFmnVfzCYWe59PPy7Q=="
+  {
+   "codigo": "2022119039",
+   "componentes": [
+    25.0,
+    29.0,
+    127.5,
+    42.0,
+    150.0,
+    50.0,
+    0,
+    25.0
+   ],
+   "cortes": [
+    181.5,
+    192.0,
+    87.61
+   ],
+   "puntos": 461.11,
+   "definitiva": 4.61,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "e15a0bdb9b0718f4cd40906b6fa3e5c0": {
-   "s": "RgLgflWTi3A9tPEny/pUjQ==",
-   "iv": "NKWPKlT6QYtaI71j",
-   "ct": "xUcRmAMb5qYJ6tL88CClL9Jyv6XLA1PESqb03NoA6f47ckjyKUP6DbYXWMFAz25D2XmeBRW9xCaQGz2Yol3y7bYIwoQeW4GY9BAaNECyxB1CWdQxW8DZg0Ha4Ah2C4eo/g8mDkPLv9LSeD3xd4jb9PE61fS7gMeP+uRtbTltRIyJchvtHqDxp+xdm1AIgL0Fqm4D+JOCkQkZ90Z+ZvmlFMU0zJDWlkUReCBAK6NwwC7xSZQ+tsf8OE0hOHIQm0BFvb3opICgDtHVDl6PNqX7pdWSAwaa2DuhHU67a+Vc8P7pTe8TOmyLeKNRj5si2PJs9Qkzk07mN4bzKlc+HrC9eo65iF7mdPo9Bv+YImDTxDooNVX3jvo="
+  {
+   "codigo": "2022119067",
+   "componentes": [
+    15.0,
+    30.0,
+    75.0,
+    31.0,
+    112.5,
+    44.0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    120.0,
+    143.5,
+    89.0
+   ],
+   "puntos": 352.5,
+   "definitiva": 3.52,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "eba91a97552ec6a6311fa862b2d1abd1": {
-   "s": "SkdEOEvXXe66tEtP0wW7pw==",
-   "iv": "vzPYOUbc3Cmq/GK2",
-   "ct": "McJDa18ETyYSn3hz6MgWCWK4Q1ZkfEWW8xO8yiK4IHRRRRWL66VIF+01s+lNjFF8W14kRNg5ZuepCdV4cMqgY4TnXv5cZOx4QvzTLefVy1Xq4U1GmBaTyteDlmOieaZrxRHvjPXf7aQlcVRVC2lpMWLOM3Hicj0u5yKkcoVm7JLJASahria0iF7rjWdYRRyyCnB4oAhz95D3Xx0DXmNEdfNwkmg4faYs6ngm4Xe29pcgZOaYpVfm6PTuneKVSD+oeYyQi4rHNnVwbYC8Qr1R8yXRpm02n6uFs5xmb7xADBOG5Gksi7Jru8d1IP0CgnOGmysw0BY05uaoI6Iw1Jegap7a7PL6CBzQvlhdT42YGY2cHyU9RlcqRNXjG+BXlqwhjg=="
+  {
+   "codigo": "2022119068",
+   "componentes": [
+    0,
+    25.0,
+    67.5,
+    0,
+    1.5,
+    0,
+    16.0,
+    25.0
+   ],
+   "cortes": [
+    92.5,
+    1.5,
+    41.0
+   ],
+   "puntos": 135.0,
+   "definitiva": 1.35,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "F",
+    "P",
+    "P"
+   ]
   },
-  "a8c878f9293900314c4f50085ec8d81e": {
-   "s": "1PUCulSXvBtwRfymVHTITw==",
-   "iv": "42ujUvfkodQi1uOk",
-   "ct": "7h4lMeCu7n4Z/1mSJfDn/5mwqiBxW06yfVq6QGcBxS9zncjkbaGF9oR+jBwFEgWUSob4YxqB4YJYzAcly/lRXeA7pxo7ZMQYP2hNO5P7Ou9VN41XDUtfMNzA3jEqJ2AR434TgZais4FkoxfwpZzpTbMR4zGHNhEctRVlPK/veXZkq9VbDgjgsROkcw16OrKu+ZMSo+KFRoWMnNfYLh7GT99mQeJ/pgjNTClMAE5ACNfpqU36eu9K54D9Z4r5P6t+N1IbTYK4AepRnG75bKhJ8bA0uXHVQThjk4I0CSvil5j6hOXszwELYwRETr/W7GwqZTjojUKytxEZAxVzy57HIyd1gMFb2zN4jTjh7wu2OfHdQkPJbt8XgTnlqov4S+LA6HXjaA=="
+  {
+   "codigo": "2022119071",
+   "componentes": [
+    0,
+    29.0,
+    97.5,
+    47.0,
+    75.0,
+    50.0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    126.5,
+    122.0,
+    95.0
+   ],
+   "puntos": 343.5,
+   "definitiva": 3.44,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "82bdf6a7804a2259df5a3887494d80f6": {
-   "s": "qwlPZrVFJ9xmjE8Y665kbw==",
-   "iv": "4T5dSUPGbTNlAXXI",
-   "ct": "31WzfUi0YTQCBsEL7FcAYczoum0FJ4PqIg1k4RlUMtEGEI4tGMqSGfyiXhFYa8T0nJd492whTx+92Uv/gCqS6vhrEO4F73UW0K7wofVKCqkqlIM3AgKFTqGBwalyHBZaBEggQQSEkfXdmG6FFUgiPVECyXZnNJVUFOLpiLGN5W3KYTxWtJiSzTUbW8GKhxDccZeqlPRdzQk3VottmxKRrQO36SpwHJSEMzm4WccC8AkttbmS5LWlX54VDgGgreC0IREhK0qEKpIBFouCHmCtbXCFmKRsq/DcT0dj8oKrJ68YpNI5jFLqxz1hbaS0uGP+4ZsrwhryGDGjZHgpzSvUr7PIPZXLepCvvqlVxMgqNjllg5GPQA/wD4yr6nvdvg=="
+  {
+   "codigo": "2022119081",
+   "componentes": [
+    20.0,
+    30.0,
+    150.0,
+    31.0,
+    150.0,
+    44.0,
+    20.0,
+    25.0
+   ],
+   "cortes": [
+    200.0,
+    181.0,
+    89.37
+   ],
+   "puntos": 470.37,
+   "definitiva": 4.7,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "6ec8f064f384b0051467c2ebd3336a05": {
-   "s": "/IicMBAcybDpRHLyxOfNXg==",
-   "iv": "psMLTtRMFWzagEy+",
-   "ct": "LcWKygzoNsMlp6aDo3zxKQddfjvE/mmDKpYOPsPPOjj6OHMOjJzMZ7zlw2i/vixIrxUtZD+Tw8v5lLBWWI32/1JryT1i7YhdF2v+p6MwhgOL85cfB2OF4rJrFs8JsVDPa+yw0ZlxUdrWi0GUbU+vYvw5eHcq6/QhHAUpsdcCKbokjQUMtYZpboW+veXYhjHhq8ZNNwt8YMR3G6/YI5xcp9c20kwHguttbDNFG0ZyX6TT0VT0pJ0YwvyBcp24btsTtzjpCUmu6eVemSl6eQ6CPgI+zHwp3fwCiBCrl7DSopGx3wpyUGDuMnuu+HTKbpRVOHRT6C1vnbiBPMeUZlLn0zlmG2iF9sFiFtY2V3S7ANCN0dOS0VVYrgt4pM3URvg="
+  {
+   "codigo": "2022119082",
+   "componentes": [
+    0,
+    30.0,
+    37.5,
+    47.0,
+    120.0,
+    50.0,
+    17.0,
+    25.0
+   ],
+   "cortes": [
+    67.5,
+    167.0,
+    92.0
+   ],
+   "puntos": 326.5,
+   "definitiva": 3.27,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "F",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "688c1fa451ac0a214b56f6236fe5ebc1": {
-   "s": "Gkm9V6oWNvuk2IGZd87ETw==",
-   "iv": "yhxbFa9oeWgWXr1q",
-   "ct": "zrZrPqCoZxigmG9+vuEW/jw5ufSL7gUUWxpwSyZkl+DsP6cBQd87MPMP3X7TbYAYkmOR1hnwr56kTBB32ggidIyoZai8qMo/0S5Lok82ksUfevQo0TS/MKSryZ8sQd1UCN6svsgiKd5JWnK3F3CuKZKAohwMDG+9vXmEuV5+Rp6YWHKYQqSkJdWLe30RaDCWCwmwLXyK1steBlBDCNj64AxEjhiQvzH1u203Nm3lJfKpq9YPSaa8QBiQbkYOHr0nbi8CuDM4OP1dpqNqf9fxpRz7AqWHPq9VVZWbOyAnl76DeFnt4o1jMS7bHu7u6+cOuzSfOFF0j/S8bNe/GD3GT+W9dABURlz6rGXivI/WQxGlvHV+tjy5IWfRuMm7Tx3H"
+  {
+   "codigo": "2022219014",
+   "componentes": [
+    0,
+    29.0,
+    45.0,
+    38.0,
+    135.0,
+    45.0,
+    17.0,
+    25.0
+   ],
+   "cortes": [
+    74.0,
+    173.0,
+    87.0
+   ],
+   "puntos": 334.0,
+   "definitiva": 3.34,
+   "asistencia": [
+    "P",
+    "F",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "F",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "97fe36750dad30d590825570c03f7894": {
-   "s": "LGMGKhWyqDEQPmFd6idOwg==",
-   "iv": "H7/jH+xGdGqoax2+",
-   "ct": "4jHeygrhUm+e5//E6qJ776giZdm+lRam7rUV5lGnzKeTCFAYH2HQc7lkoY123uhSt5uJxPOscn2loJ3B+67V/nx90lfZ3syI1pUWOId90IOb5fW8dTvKPQLqwYaENIEFOuE7YhKSnpZI8ArCofWtyhPp3l9v+nYFkf17P5+xbSjOgG234wvbB+EYl7F7bJGJPevZTmu6xzu8iBjbDsl2LnqJ/Lr+NVuIZEAKbNQdsu17AHVL7lH4EOk/pCCVVSNP9RtvoCNTn3cVhZ3Iz6gNATy4kGmO7DB4a6pwP10fNhpwTm0Hp+O3XxIfxf3Qh82Od6hLyyYQ8QASslMK+RPRN/B9sxj6dejYJam5B9L2qJOtXjOE87eIrExODhSC0ZAas8M="
+  {
+   "codigo": "2022219050",
+   "componentes": [
+    0,
+    29.0,
+    52.5,
+    38.0,
+    120.0,
+    45.0,
+    17.0,
+    25.0
+   ],
+   "cortes": [
+    81.5,
+    158.0,
+    87.0
+   ],
+   "puntos": 326.5,
+   "definitiva": 3.27,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "6fde72a3de8a821021595063029bfc58": {
-   "s": "c8WQdgVCNPa3FY/YFzZ9/A==",
-   "iv": "xwtTTg3VcZ9nx2Lt",
-   "ct": "2f0JnkgeGquZ37z5oA3ziezMBAhZaX/PrUpoYDggKm7tV95og7pFxH6P6tgADOjfuHI7brQPJWe3AiaBwY7WByJ0iySsKod7YdXoDp21d9De9gDzzhzNfSQNdV5rDe8N6wyWhWmEfv32wP8T7qPtoZxpXDMCisjDmnz32cS3O9a6DQi6iGvDnuI67PW8RlW3roEDSVZ/2ns7WLTroSOxSjIJKQ1H48n7QC6CcTeI0RxIJan0jSxoASHeP1JPLQI3AqrTomOgKCADHNExl0Xk/YtWDqLSCB9OT3XapwZDxmerxBts9jD5/tOkpH2QxXidLfksHoMfVUWjQXyv74Nm8DCpcDjDBr6k7fQSJdu38p/bhYdc38hlhWydwSEElIrZtCOr0A=="
+  {
+   "codigo": "2023119020",
+   "componentes": [
+    20.0,
+    28.0,
+    75.0,
+    45.0,
+    67.5,
+    47.0,
+    19.0,
+    25.0
+   ],
+   "cortes": [
+    123.0,
+    112.5,
+    91.0
+   ],
+   "puntos": 326.5,
+   "definitiva": 3.27,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   },
-  "2178b690083bf5ba252c645b014fed4d": {
-   "s": "cQfh2zyaeTJ9dULWwu4/2w==",
-   "iv": "GTfTZ4e4QtIRX0yM",
-   "ct": "oLUiW+Hj2i69KOBaGQKg+7go11jg8vHDTp1gtvAZPWWsWZbo17xlgSkUMEQRceKiiRd2llNRyWiM9db9Tnbe8tqDzPXPYmgUgx50WQ4MOzWkePiOdgizYh5rrjc4FFPU2f7iy2JcJEx77BsW0gfmbhRC9RPe9bUQYEGgBbnzjTxa9Vf35qLsk5MDd0hWhLba0SwuEUFvypt5nX9Tw4QCfhGtZTbDS+cZA6zmaspYEJUAcG79hrd34wiXUOw2MJOhDwZvJQhVXXdT6qCl8SbJKMufm1mM3Az+U5VoHT7L6o/+hpz4aVCV4lGAGg6VM46b9x+Prsqx4jGrVUAVPPN1AwwnBXQgygHhjCayhplTR37WsxX4Joon52iZDTeRRzxR30WwmVM="
+  {
+   "codigo": "2023119055",
+   "componentes": [
+    25.0,
+    28.0,
+    45.0,
+    24.0,
+    150.0,
+    0,
+    20.0,
+    1.0
+   ],
+   "cortes": [
+    98.0,
+    174.0,
+    63.8
+   ],
+   "puntos": 335.8,
+   "definitiva": 3.36,
+   "asistencia": [
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P",
+    "P"
+   ]
   }
- }
+ ]
 }

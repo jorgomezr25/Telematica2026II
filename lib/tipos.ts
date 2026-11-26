@@ -29,12 +29,6 @@ export interface Sesion {
 /** P = presente, R = retardo, F = ausente, J = falta justificada, null = sin registro. */
 export type EstadoAsistencia = "P" | "R" | "F" | "J" | null;
 
-export interface RegistroCifrado {
-  s: string; // sal (base64)
-  iv: string; // vector de inicialización (base64)
-  ct: string; // texto cifrado AES-GCM (base64)
-}
-
 export interface Curso {
   id: string;
   curso: string;
@@ -57,14 +51,14 @@ export interface Curso {
     definitiva: number | null;
     asistencia?: number | null;
   };
-  kdf: { alg: string; iteraciones: number };
-  registros: Record<string, RegistroCifrado>;
+  modo?: "publico" | "cifrado";
+  estudiantes?: NotasEstudiante[];
 }
 
-// Contenido descifrado del registro de un estudiante.
+// Registro de un estudiante (en modo público no lleva nombre).
 export interface NotasEstudiante {
   codigo: string;
-  nombre: string;
+  nombre?: string;
   componentes: (number | null)[];
   cortes: (number | null)[];
   puntos: number;

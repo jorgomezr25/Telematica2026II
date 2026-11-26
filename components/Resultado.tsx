@@ -15,9 +15,9 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
       <div className="tarjeta">
         <div className="encabezado">
           <div>
-            <p className="nombre">{notas.nombre}</p>
+            <p className="nombre">{notas.nombre ?? `Código ${notas.codigo}`}</p>
             <div className="sub">
-              Código {notas.codigo} · {curso.curso} · Grupo {curso.grupo} · {curso.periodo}
+              {notas.nombre ? `Código ${notas.codigo} · ` : ""}{curso.curso} · Grupo {curso.grupo} · {curso.periodo}
             </div>
           </div>
           <div className="final">
@@ -97,7 +97,7 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
         <Asistencia curso={curso} estados={notas.asistencia} />
       )}
 
-      <button className="secundario" onClick={onSalir}>Salir</button>
+      <button className="secundario" onClick={onSalir}>← Volver al listado</button>
     </>
   );
 }

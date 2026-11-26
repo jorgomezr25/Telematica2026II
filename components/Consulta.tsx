@@ -1,18 +1,21 @@
 "use client";
 
-import { useEffect, useState, type FormEvent } from "react";
-import { consultar } from "@/lib/cifrado";
+import { useEffect, useMemo, useState } from "react";
+import { num } from "@/lib/formato";
 import type { Curso, CursoIndice, NotasEstudiante } from "@/lib/tipos";
 import Resultado from "./Resultado";
+
+const porcentajeAsistencia = (e: NotasEstudiante) => {
+  const reg = (e.asistencia ?? []).filter((x) => x !== null);
+  return reg.length ? (reg.filter((x) => x === "P" || x === "R").length / reg.length) * 100 : null;
+};
 
 export default function Consulta() {
   const [cursos, setCursos] = useState<CursoIndice[]>([]);
   const [curso, setCurso] = useState<Curso | null>(null);
-  const [codigo, setCodigo] = useState("");
-  const [clave, setClave] = useState("");
-  const [notas, setNotas] = useState<NotasEstudiante | null>(null);
+  const [filtro, setFiltro] = useState("");
+  const [codigo, setCodigo] = useState<string | null>(null);
   const [error, setError] = useState("");
-  const [cargando, setCargando] = useState(false);
 
   async function cargarCurso(c: CursoIndice) {
     setCurso(null);
@@ -30,64 +33,79 @@ export default function Consulta() {
       .catch(() => setError("No se pudieron cargar los datos del curso."));
   }, []);
 
-  async function enviar(e: FormEvent) {
-    e.preventDefault();
-    if (!curso) return;
-    setError("");
-    setCargando(true);
-    const r = await consultar(curso, codigo, clave);
-    setCargando(false);
-    if (r) setNotas(r);
-    else setError("Código o clave incorrectos. Revisa los datos e intenta de nuevo.");
-  }
+  // El código seleccionado vive en la URL (#codigo) para que funcione el botón Atrás.
+  useEffect(() => {
+    const leer = () => setCodigo(decodeURIComponent(location.hash.slice(1)) || null);
+    leer();
+    window.addEventListener("hashchange", leer);
+    return () => window.removeEventListener("hashchange", leer);
+  }, []);
 
-  function salir() {
-    setNotas(null);
-    setClave("");
-  }
+  const lista = useMemo(() => {
+    const todos = curso?.estudiantes ?? [];
+    const f = filtro.replace(/\s/g, "");
+    return f ? todos.filter((e) => e.codigo.includes(f)) : todos;
+  }, [curso, filtro]);
+
+  const seleccionado = curso?.estudiantes?.find((e) => e.codigo === codigo) ?? null;
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [seleccionado]);
 
   return (
     <>
       <main className="ancho contenido">
-        {notas && curso ? (
-          <Resultado curso={curso} notas={notas} onSalir={salir} />
-        ) : (
+        {error && <div className="tarjeta mensaje">{error}</div>}
+        {curso && seleccionado ? (
+          <Resultado curso={curso} notas={seleccionado} onSalir={() => { location.hash = ""; }} />
+        ) : curso ? (
           <section className="tarjeta">
-            <form className="rejilla" onSubmit={enviar} autoComplete="off">
+            <div className="encabezado">
+              <div>
+                <h2 className="titulo-seccion">{curso.curso} · Grupo {curso.grupo} · {curso.periodo}</h2>
+                <div className="sub">{curso.estudiantes?.length ?? 0} estudiantes · Haz clic en tu código para ver el detalle</div>
+              </div>
               {cursos.length > 1 && (
-                <div className="completa">
-                  <label htmlFor="curso">Curso</label>
-                  <select id="curso" onChange={(e) => cargarCurso(cursos[+e.target.value])}>
-                    {cursos.map((c, i) => (
-                      <option key={c.id} value={i}>
-                        {c.titulo}
-                      </option>
-                    ))}
-                  </select>
-                </div>
+                <select className="selector" aria-label="Curso" onChange={(e) => cargarCurso(cursos[+e.target.value])}>
+                  {cursos.map((c, i) => <option key={c.id} value={i}>{c.titulo}</option>)}
+                </select>
               )}
-              <div>
-                <label htmlFor="codigo">Código estudiantil</label>
-                <input id="codigo" inputMode="numeric" placeholder="Ej.: 2022119033" required
-                  value={codigo} onChange={(e) => setCodigo(e.target.value)} />
-              </div>
-              <div>
-                <label htmlFor="clave">Clave personal</label>
-                <input id="clave" type="password" placeholder="8 caracteres" required autoCapitalize="characters"
-                  value={clave} onChange={(e) => setClave(e.target.value)} />
-              </div>
-              <div className="completa">
-                <button type="submit" disabled={cargando || !curso}>
-                  {cargando ? "Verificando…" : "Consultar"}
-                </button>
-              </div>
-            </form>
-            <div className="mensaje" role="alert">{error}</div>
-            <p className="pista">
-              La clave personal la entrega el profesor. Tus notas viajan cifradas y solo se descifran en tu navegador
-              con tu código y tu clave.
-            </p>
+            </div>
+            <input className="buscador" inputMode="numeric" placeholder="Buscar código…" value={filtro}
+              onChange={(e) => setFiltro(e.target.value)} aria-label="Buscar código" />
+            <div className="desplazable">
+              <table className="listado">
+                <thead>
+                  <tr>
+                    <th>Código</th>
+                    <th className="num">Definitiva</th>
+                    <th className="num">Estado</th>
+                    <th className="num">Asistencia</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {lista.map((e) => {
+                    const ok = e.definitiva >= curso.nota_minima;
+                    const pa = porcentajeAsistencia(e);
+                    return (
+                      <tr key={e.codigo} onClick={() => { location.hash = e.codigo; }}>
+                        <td><a href={`#${e.codigo}`} className="codigo">{e.codigo}</a></td>
+                        <td className="num"><b>{num(e.definitiva, 2)}</b></td>
+                        <td className="num"><span className={`pildora ${ok ? "ok" : "mal"}`}>{ok ? "Aprobando" : "Por debajo"}</span></td>
+                        <td className="num">{pa == null ? "—" : `${num(pa, 0)}%`}</td>
+                      </tr>
+                    );
+                  })}
+                  {lista.length === 0 && (
+                    <tr><td colSpan={4} className="tenue">Ningún código coincide con la búsqueda.</td></tr>
+                  )}
+                </tbody>
+              </table>
+            </div>
           </section>
+        ) : (
+          !error && <div className="tarjeta tenue">Cargando…</div>
         )}
       </main>
       {curso && (

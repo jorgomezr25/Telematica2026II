@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Consulta de notas · Prof. Jorge Gómez Rojas",
-  description: "Consulta individual de notas con código y clave personal.",
+  description: "Notas y asistencia por código estudiantil.",
   robots: { index: false, follow: false },
 };
 
