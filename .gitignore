@@ -10,3 +10,4 @@ next-env.d.ts
 *.xlsx
 CLAVES*
 .DS_Store
+.vercel
