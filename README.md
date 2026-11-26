@@ -1,4 +1,6 @@
-# Consulta de notas (Next.js)
+# Telematica2026II · notas y asistencia (Next.js)
+
+Telemática, grupo 1, periodo 2026II · Ingeniería Electrónica · Universidad del Magdalena. Escala de 0 a 500 puntos sin decimales; se aprueba con 300.
 
 Listado de notas y asistencia por código estudiantil, sin nombres. Al hacer clic en un código se ve el detalle (cortes, actividades y asistencia por clase). Cada estudiante tiene enlace directo: `/#<código>`.
 

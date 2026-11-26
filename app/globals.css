@@ -82,3 +82,5 @@ tr.grupo td { background: var(--pri-2); font-weight: 650; font-size: 14px; }
 .codigo { color: var(--pri); font-weight: 600; text-decoration: none; font-variant-numeric: tabular-nums; }
 .codigo:hover { text-decoration: underline; }
 .listado .pildora { margin-top: 0; }
+
+.final .n .de { font-size: 18px; color: var(--tenue); font-weight: 500; }

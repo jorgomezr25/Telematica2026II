@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { fechaCorta, num, pts } from "@/lib/formato";
+import { fechaCorta, pts } from "@/lib/formato";
 import type { Curso, NotasEstudiante } from "@/lib/tipos";
 import Asistencia from "./Asistencia";
 
@@ -8,7 +8,6 @@ const Pendiente = () => <span className="pendiente">Pendiente</span>;
 export default function Resultado({ curso, notas, onSalir }: { curso: Curso; notas: NotasEstudiante; onSalir: () => void }) {
   const st = curso.estadisticas;
   const aprueba = notas.definitiva >= curso.nota_minima;
-  const totalMax = curso.cortes.reduce((s, k) => s + k.max, 0);
 
   return (
     <>
@@ -21,10 +20,10 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
             </div>
           </div>
           <div className="final">
-            <div className="sub">Definitiva acumulada</div>
-            <div className="n">{num(notas.definitiva, 2)}</div>
+            <div className="sub">Nota definitiva acumulada</div>
+            <div className="n">{notas.definitiva}<span className="de"> / {curso.max_total}</span></div>
             <div className={`pildora ${aprueba ? "ok" : "mal"}`}>
-              {aprueba ? "Aprobando" : `Por debajo de ${num(curso.nota_minima, 1)}`}
+              {aprueba ? "Aprobando" : `Por debajo de ${curso.nota_minima}`}
             </div>
           </div>
         </div>
@@ -49,7 +48,7 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
         </div>
         <div className="leyenda">
           <span><i />Promedio del grupo</span>
-          <span>Puntos acumulados: {pts(notas.puntos)} de {totalMax} (nota = puntos ÷ {curso.escala})</span>
+          <span>Escala de 0 a {curso.max_total} puntos; se aprueba con {curso.nota_minima}.</span>
         </div>
       </div>
 
@@ -60,14 +59,13 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
               <th>Actividad</th>
               <th className="num">Peso</th>
               <th className="num">Puntos</th>
-              <th className="num">Equiv. 0–5</th>
               <th className="num">Prom. grupo</th>
             </tr>
           </thead>
           <tbody>
             {curso.cortes.map((k) => (
               <Fragment key={k.corte}>
-                <tr className="grupo"><td colSpan={5}>{k.nombre}</td></tr>
+                <tr className="grupo"><td colSpan={2}>{k.nombre}</td><td className="num">{notas.cortes[curso.cortes.indexOf(k)] ?? "—"} / {k.max}</td><td className="num">{st.cortes[curso.cortes.indexOf(k)] ?? "—"}</td></tr>
                 {curso.componentes.map((m, i) => {
                   if (m.corte !== k.corte) return null;
                   const v = notas.componentes[i];
@@ -80,12 +78,11 @@ export default function Resultado({ curso, notas, onSalir }: { curso: Curso; not
                       </td>
                       <td className="num">{m.peso}%</td>
                       <td className="num">{v == null ? <Pendiente /> : <><b>{pts(v)}</b> / {m.max}</>}</td>
-                      <td className="num">{v == null ? "—" : num((v / m.max) * 5, 2)}</td>
                       <td className="num tenue">{prom == null ? "—" : pts(prom)}</td>
                     </tr>
                   );
                 })}
-                {k.nota && <tr><td colSpan={5} className="nota sin-borde">{k.nota}</td></tr>}
+                {k.nota && <tr><td colSpan={4} className="nota sin-borde">{k.nota}</td></tr>}
               </Fragment>
             ))}
           </tbody>

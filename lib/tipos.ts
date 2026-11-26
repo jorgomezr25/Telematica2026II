@@ -36,8 +36,8 @@ export interface Curso {
   grupo: string;
   periodo: string;
   profesor: string;
-  escala: number;
-  nota_minima: number;
+  max_total: number; // puntaje máximo (500)
+  nota_minima: number; // puntaje mínimo para aprobar (300)
   aviso: string;
   actualizado: string;
   componentes: Componente[];
@@ -61,7 +61,6 @@ export interface NotasEstudiante {
   nombre?: string;
   componentes: (number | null)[];
   cortes: (number | null)[];
-  puntos: number;
-  definitiva: number;
+  definitiva: number; // 0 a max_total, entero
   asistencia?: EstadoAsistencia[];
 }

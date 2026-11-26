@@ -79,7 +79,7 @@ export default function Consulta() {
                 <thead>
                   <tr>
                     <th>Código</th>
-                    <th className="num">Definitiva</th>
+                    <th className="num">Nota definitiva</th>
                     <th className="num">Estado</th>
                     <th className="num">Asistencia</th>
                   </tr>
@@ -91,7 +91,7 @@ export default function Consulta() {
                     return (
                       <tr key={e.codigo} onClick={() => { location.hash = e.codigo; }}>
                         <td><a href={`#${e.codigo}`} className="codigo">{e.codigo}</a></td>
-                        <td className="num"><b>{num(e.definitiva, 2)}</b></td>
+                        <td className="num"><b>{e.definitiva}</b> <span className="tenue">/ {curso.max_total}</span></td>
                         <td className="num"><span className={`pildora ${ok ? "ok" : "mal"}`}>{ok ? "Aprobando" : "Por debajo"}</span></td>
                         <td className="num">{pa == null ? "—" : `${num(pa, 0)}%`}</td>
                       </tr>

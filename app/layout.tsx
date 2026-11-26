@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Consulta de notas · Prof. Jorge Gómez Rojas",
+  title: "Telemática 2026II · Notas y asistencia",
   description: "Notas y asistencia por código estudiantil.",
   robots: { index: false, follow: false },
 };
@@ -16,7 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="cabecera">
           <div className="ancho">
             <small>Universidad del Magdalena · Facultad de Ingeniería</small>
-            <h1>Consulta de notas</h1>
+            <h1>Telemática 2026II · Notas y asistencia</h1>
           </div>
         </header>
         {children}
