@@ -1,0 +1,4 @@
+*.csv
+*.xlsx
+CLAVES*
+.DS_Store
