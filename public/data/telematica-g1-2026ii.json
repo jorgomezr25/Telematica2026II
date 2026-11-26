@@ -8,7 +8,7 @@
  "max_total": 500,
  "nota_minima": 300,
  "aviso": "Consulta informativa. La nota oficial es la registrada en AYRE.",
- "actualizado": "2026-11-26 17:56",
+ "actualizado": "2026-11-26 18:43",
  "componentes": [
   {
    "corte": 1,
@@ -153,8 +153,7 @@
    132,
    79
   ],
-  "definitiva": 320,
-  "asistencia": 97
+  "definitiva": 320
  },
  "estudiantes": [
   {
